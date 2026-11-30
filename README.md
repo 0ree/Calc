@@ -1,8 +1,8 @@
-# Ex.08 Design of a Standard Calculator
+# Ex.06 Design of a Standard Calculator
 ## Date:
 
 ## AIM:
-To design a web application for a standard calculator with minimum five operations.
+To design a web application for a standard calculator with minimum five operations using JavaScript.
 
 ## DESIGN STEPS:
 
@@ -22,11 +22,11 @@ Write JavaScript program for implementing five different operations.
 Validate the HTML and CSS code.
 
 ### Step 6:
-Publish the website in the given URL.
+Publish the website in Localhost.
 
 ## PROGRAM :
 
 ## OUTPUT:
 
 ## RESULT:
-The program for designing a standard calculator using HTML and CSS is executed successfully.
+The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
