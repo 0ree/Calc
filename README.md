@@ -1,5 +1,7 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:4.12.2026
+## Name:Deeban B
+## Ref.Number: 26010493
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
