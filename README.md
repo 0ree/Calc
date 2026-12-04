@@ -7,26 +7,25 @@ To design a web application for a standard calculator with minimum five operatio
 ## DESIGN STEPS:
 
 ### Step 1:
-Clone the github repository and create Django admin interface.
+Create the calculator interface using HTML.
 
 ### Step 2:
-Change settings.py file to allow request from all hosts.
+Style the calculator layout and buttons using CSS.
 
 ### Step 3:
-Use CSS for creating attractive colors.
+Implement arithmetic operations, clear, delete, decimal, and keyboard input using JavaScript.
 
 ### Step 4:
-Write JavaScript program for implementing five different operations.
+Open `calculator/index.html` in a browser and validate the calculator operations.
 
 ### Step 5:
-Validate the HTML and CSS code.
-
-### Step 6:
-Publish the website in Localhost.
+Capture the calculator output for this README.
 
 ## PROGRAM :
+Open [`calculator/index.html`](calculator/index.html) directly in a browser. The source files are [`calculator/index.html`](calculator/index.html), [`calculator/style.css`](calculator/style.css), and [`calculator/script.js`](calculator/script.js).
 
 ## OUTPUT:
+![Calculator screenshot](calculator/screenshot.png)
 
 ## RESULT:
-The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
+The standard calculator using HTML, CSS, and JavaScript is implemented and tested successfully.
